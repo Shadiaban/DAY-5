@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "IntegrallCF";
+    src: url("/font/intellectual.otf") format("opentype");
+    font-weight: 700;
+    font-style:normal;
+
+}
